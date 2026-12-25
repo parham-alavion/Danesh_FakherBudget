@@ -135,3 +135,19 @@
 .pfile{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid #eee}.pfile:last-child{border:0}.pfile .fn{font-size:12px;color:#27754c;margin-top:4px}
 .pmsg{border-right:3px solid #d2ac67;background:#fafafa;padding:10px 14px;border-radius:6px;margin:10px 0}.pmsg.nona{border-right-color:#3a77b5;background:#f0f6fc}
 .pmsg .mh{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#777;margin-bottom:4px}
+
+/* خوانایی صفحه پیش‌بینی بودجه (فقط داخل .bud2) */
+@font-face{font-family:vazir;font-weight:400;src:url('assets/Vazirmatn-FD-Regular.woff2') format('woff2')}
+@font-face{font-family:vazir;font-weight:500;src:url('assets/Vazirmatn-FD-Medium.woff2') format('woff2')}
+@font-face{font-family:vazir;font-weight:700;src:url('assets/Vazirmatn-FD-Bold.woff2') format('woff2')}
+.bud2{font-family:vazir,yekan,Tahoma,Arial,sans-serif;font-size:15px;line-height:1.85}
+.bud2 h1{font-size:26px;font-weight:700}.bud2 h2{font-size:19px;font-weight:700}.bud2 h3{font-size:16.5px;font-weight:700}
+.bud2 b,.bud2 strong{font-weight:700}
+.bud2 .small{font-size:13.5px}.bud2 .muted{color:#555}
+.bud2 .field label{font-size:14px;font-weight:500;color:#333}
+.bud2 input,.bud2 select,.bud2 textarea{font-size:15px}
+.bud2 table input{font-size:14px}
+.bud2 th{font-size:13.5px;font-weight:700;color:#333}.bud2 td{font-size:14.5px}
+.bud2 .btn{font-size:14.5px;font-weight:500}.bud2 .btn.primary{font-weight:700}
+.bud2 .tabs button{font-size:15.5px;font-weight:500}
+.bud2 .badge{font-size:13px}.bud2 .notice{font-size:14.5px}

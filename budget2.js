@@ -316,7 +316,7 @@ function revPage(){
 
 pages.budget=()=>{
   derive();
-  return `${heading('پیش‌بینی بودجه دانا',`سال مالی ${B().hdr.year} · ${esc(B().hdr.version)} · واحد: ${esc(B().hdr.unit)}`)}${headerCard()}${stepper()}${TAB==='hr'?hrPage():TAB==='pl'?plPage():TAB==='cash'?cashPage():revPage()}`;
+  return `<div class="bud2">${heading('پیش‌بینی بودجه دانا',`سال مالی ${B().hdr.year} · ${esc(B().hdr.version)} · واحد: ${esc(B().hdr.unit)}`)}${headerCard()}${stepper()}${TAB==='hr'?hrPage():TAB==='pl'?plPage():TAB==='cash'?cashPage():revPage()}</div>`;
 };
 
 /* ---------- تکمیل، نمونه، شروع مجدد ---------- */
