@@ -122,3 +122,16 @@
 .lchint{font-size:11px;color:#9b7331;text-align:left;opacity:0;transition:opacity .15s}.lcwrap:hover .lchint{opacity:1}
 
 .lcwrap{cursor:default}.hit{cursor:pointer}.hit:hover{fill:#d2ac6726}
+
+/* پیش‌بینی بودجه — ساختار جدید */
+.b2t{white-space:nowrap}.b2t th,.b2t td{padding:6px 8px;vertical-align:middle}
+.b2i{width:84px;text-align:center;padding:5px 6px}.b2x{padding:5px 6px}
+.b2t tr.stsum td{background:#f4f4f4;font-weight:bold}.b2t tr.stres td{background:#e6e2d8;font-weight:bold}
+.card h3{margin:18px 0 8px;font-size:15px}
+
+/* برنامه پروژه‌ها و پنل نونا */
+.brand .nonalogo{width:49px;height:49px;border-radius:9px;background:#d2ac67;color:#1b1b1b;display:grid;place-items:center;font-weight:bold;font-size:25px;flex:none}
+.segments button{font-size:13px}
+.pfile{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid #eee}.pfile:last-child{border:0}.pfile .fn{font-size:12px;color:#27754c;margin-top:4px}
+.pmsg{border-right:3px solid #d2ac67;background:#fafafa;padding:10px 14px;border-radius:6px;margin:10px 0}.pmsg.nona{border-right-color:#3a77b5;background:#f0f6fc}
+.pmsg .mh{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:#777;margin-bottom:4px}

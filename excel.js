@@ -430,6 +430,6 @@ pages.history=()=>{
   <div class="field" style="margin:0"><label>۲. فایل اکسل</label><button class="btn ${y?'primary':''}" ${y?'':'disabled'} onclick="hyImport()">${y?`ورود عملکرد ${fa(y)} از اکسل`:'ابتدا سال را انتخاب کنید'}</button></div></div></div>
   <div class="card" style="margin-top:18px"><h2>سال‌های ثبت‌شده</h2><div class="tablewrap"><table><thead><tr><th>سال مالی</th><th>تعداد سرفصل</th><th>جمع درآمد</th><th>جمع هزینه</th><th>سود/زیان ناخالص</th><th></th></tr></thead><tbody>${have.length?have.map(x=>{const d=adata(x),i=tot(d,'درآمد'),c=tot(d,'هزینه');return `<tr><td><b>${fa(x)}</b></td><td>${num(FORMS.reduce((a,f)=>a+d[f].length,0))}</td><td>${R(i)}</td><td>${R(c)}</td><td class="${i-c<0?'t-bad':'t-good'}">${(i-c>0?'+':i-c<0?'−':'')+R(Math.abs(i-c))}</td><td><button class="btn" onclick="hyView(${x})">مشاهده</button></td></tr>`}).join(''):'<tr><td colspan="6" class="empty">هنوز عملکردی برای سال‌های قبل ثبت نشده است.</td></tr>'}</tbody></table></div></div>`;
 };
-window.XL={loadXLSX,saveBlob};
+window.XL={loadXLSX,saveBlob,parseCSV,readRows};
 render();
 })();

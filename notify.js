@@ -4,6 +4,7 @@ S.notifRead=S.notifRead||[];
 let open=false;
 
 function notifs(){
+  if(S.scope==='nona')return window.prjNotifs?prjNotifs():[];
   const list=[];
   if(S.scope==='holding'){
     const rev=companies.filter(c=>HB.hstatus(c)==='review');
@@ -21,7 +22,7 @@ function notifs(){
       list.push({id:'c-rej-fake',tone:'bad',title:'درخواست بودجه رد شد',text:'درخواست بودجه ۱۴۰۶ که ارسال کرده‌اید توسط مدیر مالی هلدینگ رد شده است و باید آن را اصلاح کنید.',time:'امروز',action:['مشاهده درخواست‌ها','workflow']});
     }
   }
-  return list;
+  return window.prjNotifs?list.concat(prjNotifs()):list;
 }
 const unread=()=>notifs().filter(n=>!S.notifRead.includes(n.id));
 

@@ -236,7 +236,7 @@ window.companyDashboard=()=>{
   const aCol=dm==='درآمد'?'#3f9a7e':dm==='هزینه'?'#b04a3b':'#3a77b5';
   const aMc=aM.map((v,i)=>L>=0&&i<=L?v:null);
   const c2=(L>=0||b05)?lineChart(months,[{name:'بودجه ۱۴۰۵',data:bM,color:'#d2ac67',dash:true},{name:'محقق‌شده ۱۴۰۵',data:aMc,color:aCol}],{h:240,unit:dm==='حاشیه سود'?'درصد':'میلیون ریال',title:'بودجه ۱۴۰۵ و محقق‌شده ۱۴۰۵ · '+dm}):empty;
-  return `${heading('نمای کلی شرکت دانا','وضعیت بودجه ۱۴۰۶ و عملکرد محقق‌شده ۱۴۰۵',`<div class="row" style="gap:16px;align-items:center">${ratingHtml()}<button class="btn" onclick="go('budget')">پیش‌بینی بودجه</button></div>`)}
+  return `${heading('نمای کلی شرکت دانا','وضعیت بودجه ۱۴۰۶ و عملکرد محقق‌شده ۱۴۰۵',`<div class="row" style="gap:16px;align-items:center">${ratingHtml()}</div>`)}
   ${S.demoSeed?`<div class="notice" style="margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px"><span>داده‌های این صفحه نمونه هستند.</span><button class="btn link" onclick="clearDemo()">حذف داده نمونه</button></div>`:(!S.subs.length&&L<0?`<div class="notice" style="margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px"><span>برای دیدن نمونه‌ی نمای کلی می‌توانید داده نمونه بارگذاری کنید.</span><button class="btn" onclick="seedDemo()">پر کردن با داده نمونه</button></div>`:'')}
   ${statusCard()}${kpis}
   ${bsel?`<p class="muted small" style="margin:-6px 0 14px">بودجه ۱۴۰۶ از درخواست ارسال‌شده محاسبه شده است. عملکرد محقق‌شده فقط تا سال ۱۴۰۵ ثبت می‌شود.</p>`:'<p class="muted small" style="margin:-6px 0 14px">بودجه ۱۴۰۶ تا زمانی که برای هلدینگ ارسال نشود، در این صفحه خالی می‌ماند.</p>'}
